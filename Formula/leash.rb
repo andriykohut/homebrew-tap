@@ -1,25 +1,25 @@
 class Leash < Formula
   desc "Run a command and kill every process it started when it ends"
   homepage "https://github.com/andriykohut/leash"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andriykohut/leash/releases/download/v0.2.0/leash-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "716499a8b00b873a5599911c490aa96042fa05768504183e5ae8f8fd864f304f"
+      url "https://github.com/andriykohut/leash/releases/download/v0.2.1/leash-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "9960d3ad5ad6502e372bf9d70b15b5f0c99d78e330b05725ab969689be115e38"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/andriykohut/leash/releases/download/v0.2.0/leash-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ebc66ed71221b5fb5b91e507fa44ee949ee150d891780503e7ec9be8b555247d"
+      url "https://github.com/andriykohut/leash/releases/download/v0.2.1/leash-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "501127213b9346e361d74b66d78a466b59901dd4f4b578aa3408f618ca302d1e"
     end
 
     on_arm do
-      url "https://github.com/andriykohut/leash/releases/download/v0.2.0/leash-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "04a2720850b813d1957f129bc35cffc93d7dbbbf9e61f0e17ac58a6e5bbaaa66"
+      url "https://github.com/andriykohut/leash/releases/download/v0.2.1/leash-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a49f299ca458a25efcabe18d821278f835b151086816b0772f7e40b9ce50a4fc"
     end
   end
 
